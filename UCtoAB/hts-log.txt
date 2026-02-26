@@ -1,0 +1,27 @@
+HTTrack3.49-2+htsswf+htsjava launched on Thu, 26 Feb 2026 16:18:38 at https://www.undercontrol1156.com/ +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar
+(winhttrack -qwC2%Ps2u1%s%uN0%I0p3DaK0H0%kf2A25000%f#f -F "Mozilla/4.5 (compatible; HTTrack 3.0x; Windows 98)" -%F "<!-- Mirrored from %s%s by HTTrack Website Copier/3.x [XR&CO'2014], %s -->" -%l "en, *" https://www.undercontrol1156.com/ -O1 "C:\My Web Sites\UCtoAB" +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+16:19:18	Error: 	"Not Found" (404) at link https://www.undercontrol1156.com/t (from https://www.undercontrol1156.com/)
+16:19:18	Error: 	"Not Found" (404) at link https://www.undercontrol1156.com/e (from https://www.undercontrol1156.com/)
+16:20:31	Error: 	"Bad Request" (400) at link https://www.undercontrol1156.com/window.location.href (from https://www.undercontrol1156.com/)
+16:20:31	Warning: 	Moved Permanently for https://www.undercontrol1156.com/api/
+16:20:31	Warning: 	File has moved from https://www.undercontrol1156.com/api/ to https://www.undercontrol1156.com/api
+16:20:32	Warning: 	Moved Permanently for https://www.undercontrol1156.com/envelope/
+16:20:32	Warning: 	File has moved from https://www.undercontrol1156.com/envelope/ to https://www.undercontrol1156.com/envelope
+16:20:33	Error: 	"Not Found" (404) at link https://www.undercontrol1156.com/feed.xml (from https://www.undercontrol1156.com/)
+16:20:33	Error: 	"Bad Request" (400) at link https://www.undercontrol1156.com/decodeURIComponent(e (from https://www.undercontrol1156.com/)
+16:21:18	Error: 	"Not Found" (404) at link https://www.undercontrol1156.com/o (from https://www.undercontrol1156.com/robóticaparatodos)
+16:21:18	Error: 	"Bad Request" (400) at link https://www.undercontrol1156.com/"https://i.ytimg.com/vi/ap6iv5czV90/mqdefault.jpg" (from https://www.undercontrol1156.com/comunidadedeequipesfirstbr)
+16:21:18	Error: 	"Bad Request" (400) at link https://www.undercontrol1156.com/"https://i.ytimg.com/vi/GRte5-uz7S8/mqdefault.jpg" (from https://www.undercontrol1156.com/comunidadedeequipesfirstbr)
+16:21:18	Error: 	"Bad Request" (400) at link https://www.undercontrol1156.com/"https://i.ytimg.com/vi/XefpzTS-saI/mqdefault.jpg" (from https://www.undercontrol1156.com/comunidadedeequipesfirstbr)
+16:21:18	Error: 	"Bad Request" (400) at link https://www.undercontrol1156.com/"https://i.ytimg.com/vi/5wVjxr4Khfs/mqdefault.jpg" (from https://www.undercontrol1156.com/comunidadedeequipesfirstbr)
+16:21:18	Error: 	"Not Found" (404) at link https://www.undercontrol1156.com/api (from https://www.undercontrol1156.com/api/)
+16:21:18	Error: 	"Not Found" (404) at link https://www.undercontrol1156.com/envelope (from https://www.undercontrol1156.com/envelope/)
+
+HTTrack Website Copier/3.49-2 mirror complete in 2 minutes 41 seconds : 235 links scanned, 220 files written (157610218 bytes overall) [146907531 bytes received at 912469 bytes/sec], 14802459 bytes transferred using HTTP compression in 55 files, ratio 25%, 3.0 requests per connection
+(12 errors, 4 warnings, 0 messages)
